@@ -125,25 +125,6 @@ a:focus-visible {
   max-width: 47rem;
 }
 
-.role {
-  display: flex;
-  align-items: center;
-  gap: .85rem;
-  margin: 0 0 1.35rem;
-  color: var(--accent);
-  font-size: .72rem;
-  font-weight: 650;
-  letter-spacing: .15em;
-  text-transform: uppercase;
-}
-
-.role::before {
-  content: "";
-  width: 1.5rem;
-  height: 1px;
-  background: currentColor;
-}
-
 h1, h2, h3 {
   line-height: 1.13;
 }
