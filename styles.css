@@ -1,0 +1,118 @@
+:root {
+  color-scheme: dark;
+  background: #141518;
+  color: #ededeb;
+  font-family: system-ui, sans-serif;
+  line-height: 1.65;
+}
+
+body {
+  margin: 0;
+}
+
+.shell {
+  width: min(38rem, calc(100% - 3rem));
+  margin-inline: auto;
+}
+
+.home {
+  box-sizing: border-box;
+  min-height: 80vh;
+  min-height: 80svh;
+  display: grid;
+  align-content: center;
+  padding-block: 3rem;
+}
+
+h1, h2, h3 {
+  line-height: 1.15;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2.5rem, 9vw, 4.5rem);
+  letter-spacing: -.055em;
+}
+
+.intro {
+  max-width: 36ch;
+  margin: 1rem 0 1.5rem;
+  color: #bdbdc3;
+  font-size: 1.15rem;
+}
+
+.links, .posts {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .5rem 1.25rem;
+}
+
+a {
+  color: #c3d5ff;
+  text-underline-offset: .25em;
+}
+
+a[aria-current="page"] {
+  color: #ededeb;
+}
+
+a:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.site-header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: .5rem 1.25rem;
+  border-bottom: 1px solid #36373c;
+  padding-block: 1.25rem;
+}
+
+.page {
+  padding-block: 3rem;
+}
+
+.page h1 {
+  font-size: clamp(2.5rem, 8vw, 3.5rem);
+}
+
+.page section, .posts {
+  margin-top: 2.5rem;
+}
+
+h2 {
+  margin: 0 0 1.5rem;
+  font-size: 1.45rem;
+}
+
+h3 {
+  margin: 0 0 .5rem;
+  font-size: 1.1rem;
+}
+
+article p {
+  margin: 0;
+  color: #bdbdc3;
+}
+
+article + article {
+  margin-top: 1.5rem;
+}
+
+.posts li + li {
+  margin-top: 1.25rem;
+}
+
+.posts time {
+  display: block;
+  color: #bdbdc3;
+  font-size: .9rem;
+}
