@@ -136,9 +136,9 @@ h1 {
 
 .hero h1 {
   font-size: clamp(3.65rem, 10.4vw, 8.4rem);
-  letter-spacing: -.052em;
-  line-height: .91;
-  padding-bottom: .08em;
+  font-weight: 570;
+  letter-spacing: -.025em;
+  line-height: 1.04;
 }
 
 .hero h1 span {
