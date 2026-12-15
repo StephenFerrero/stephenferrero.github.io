@@ -175,3 +175,23 @@ h1 {
   }
 }
 
+
+.hero-path {
+  display: inline-flex;
+  align-items: center;
+  min-height: 3rem;
+  margin-top: 2rem;
+  padding: 0 1.1rem;
+  border: 1px solid var(--rule);
+  border-radius: .35rem;
+  color: var(--foreground);
+  font-size: .95rem;
+  font-weight: 600;
+  transition: border-color .2s, background-color .2s;
+}
+
+.hero-path:hover, .hero-path:focus-visible {
+  border-color: var(--accent);
+  background-color: rgba(188, 231, 213, .08);
+  text-decoration: none;
+}
