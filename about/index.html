@@ -3,11 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="About Stephen Ferrero.">
+  <meta name="description" content="Stephen Ferrero on leading security engineering teams, building software for analysts, and coaching middle school robotics.">
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="dark">
   <title>About | Stephen Ferrero</title>
   <link rel="stylesheet" href="../styles.css">
+  <style>
+    .about { max-width: 58rem; }
+    .about .intro { max-width: 49ch; margin-bottom: clamp(2.5rem, 6vw, 4rem); }
+    .about section {
+      display: grid;
+      grid-template-columns: 12rem minmax(0, 1fr);
+      gap: 2rem;
+      padding-block: 2rem;
+      border-block-start: 1px solid var(--rule);
+    }
+    .about h2 {
+      color: var(--accent);
+      font-size: .8rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      margin: .25rem 0 0;
+    }
+    .about section p { max-width: 60ch; margin: 0; line-height: 1.7; text-wrap: pretty; }
+    .about section p + p { margin-top: 1rem; color: #bbc5c4; }
+    .about .hero-path { margin-top: 1.5rem; }
+    @media (max-width: 44rem) {
+      .about section { grid-template-columns: 1fr; gap: .8rem; padding-block: 1.5rem; }
+    }
+  </style>
 </head>
 <body>
   <header class="shell site-header">
@@ -21,8 +45,32 @@
     </nav>
   </header>
   <main class="shell page">
-    <h1>About</h1>
-    <p class="intro">I’ve worked in IT and cybersecurity for more than 20 years. Outside work, I coach a middle school robotics team and enjoy 3D printing.</p>
+    <div class="about">
+      <h1>About</h1>
+      <p class="intro">I’m Stephen Ferrero, Director of Cybersecurity at Xantrion. I’ve spent more than 20 years in IT and security, and I still like to write code.</p>
+      <section>
+        <h2>What I build</h2>
+        <div>
+          <p>Which devices are missing protection? It sounds like a simple inventory question.</p>
+          <p>Two tools can have different names for the same laptop. Count it twice and you might send someone chasing a problem that doesn’t exist. Match two different laptops by mistake and you might miss a real one.</p>
+          <p>I built software to reconcile those records and get gaps in coverage to the people who could fix them.</p>
+        </div>
+      </section>
+      <section>
+        <h2>How I lead</h2>
+        <div>
+          <p>I built our security operations program and now lead the teams that run it and build the tools behind it. One way I decide what we should work on next is to sit with an analyst and walk through an investigation.</p>
+          <p>If the analyst has to piece together the same evidence every time, that’s a good place to automate. If the hard part is deciding what the evidence means, I want the engineer to see that firsthand. It changes what we build.</p>
+        </div>
+      </section>
+      <section>
+        <h2>Outside work</h2>
+        <div>
+          <p>I coach a middle school robotics team and enjoy 3D printing. I like watching the kids test a design, figure out why it didn’t work, and come back with a better idea.</p>
+          <a class="hero-path" href="../path/">Explore my path <span aria-hidden="true">&nbsp;→</span></a>
+        </div>
+      </section>
+    </div>
   </main>
 </body>
 </html>
