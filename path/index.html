@@ -18,6 +18,13 @@
 .timeline h3 { font-size: 1.15rem; font-weight: 600; line-height: 1.35; margin: 0; }
 .timeline p { color: var(--muted); margin: .35rem 0 0; }
 @media (max-width: 44rem) { .timeline li { grid-template-columns: 1fr; gap: .4rem; } .path-lede { margin-bottom: 3rem; } }
+  .timeline li { position: relative; padding: 2rem 0; column-gap: 2rem; }
+  .timeline li::before { content: ""; position: absolute; top: -1px; left: 0; width: 2.5rem; height: 1px; background: var(--accent); opacity: .7; }
+  .timeline .dates { color: var(--accent); font-size: .82rem; letter-spacing: .04em; line-height: 1.5; }
+  .timeline h3 { font-size: clamp(1.2rem, 2vw, 1.45rem); letter-spacing: -.025em; }
+  .timeline p.summary { max-width: 55ch; margin-top: .85rem; color: #bbc5c4; font-size: 1rem; line-height: 1.65; }
+  .path-section h2 { margin-bottom: 1.5rem; }
+  .path-lead { line-height: 1.6; }
 </style>
   </head>
   <body>
@@ -35,12 +42,12 @@
 <section class="path-section" aria-labelledby="experience">
 <h2 id="experience">Experience</h2>
 <ol class="timeline">
-<li><span class="dates">Jul 2024 – Present</span><div><h3>Director of Cybersecurity</h3><p>Xantrion</p></div></li>
-<li><span class="dates">May 2017 – Jul 2024</span><div><h3>Security and Compliance Manager</h3><p>Xantrion</p></div></li>
-  <li><span class="dates">May 2013 – May 2017</span><div><h3>Senior Security Architect</h3><p>Xantrion</p></div></li>
-<li><span class="dates">Oct 2011 – May 2013</span><div><h3>IT and Security Consultant</h3><p>Xantrion</p></div></li>
-  <li><span class="dates">Dec 2007 – Sep 2011</span><div><h3>Partner / Senior Systems Administrator</h3><p>ProvideNet IT</p></div></li>
-<li><span class="dates">Jun 2004 – Dec 2007</span><div><h3>Senior Systems Administrator</h3><p>Family Community Church</p></div></li>
+<li><span class="dates">Jul 2024 – Present</span><div><h3>Director of Cybersecurity</h3><p>Xantrion</p><p class="summary">Lead security engineering, operations, and compliance across regulated client environments, with hands-on work on platforms and automation.</p></div></li>
+<li><span class="dates">May 2017 – Jul 2024</span><div><h3>Security and Compliance Manager</h3><p>Xantrion</p><p class="summary">Built the technical and operational foundation for the security practice, including detection and response, compliance, and internal tooling.</p></div></li>
+  <li><span class="dates">May 2013 – May 2017</span><div><h3>Senior Security Architect</h3><p>Xantrion</p><p class="summary">Designed and implemented security architecture across networks, endpoints, identity, and disaster recovery.</p></div></li>
+<li><span class="dates">Oct 2011 – May 2013</span><div><h3>IT and Security Consultant</h3><p>Xantrion</p><p class="summary">Managed infrastructure projects and day-to-day support across client networks, servers, and endpoints.</p></div></li>
+  <li><span class="dates">Dec 2007 – Sep 2011</span><div><h3>Partner / Senior Systems Administrator</h3><p>ProvideNet IT</p><p class="summary">Managed a service delivery team supporting customer IT systems, client relationships, and complex projects.</p></div></li>
+<li><span class="dates">Jun 2004 – Dec 2007</span><div><h3>Senior Systems Administrator</h3><p>Family Community Church</p><p class="summary">Designed, installed, and managed network systems, servers, and workstations.</p></div></li>
 </ol>
 </section>
 <section class="path-section" aria-labelledby="education">
